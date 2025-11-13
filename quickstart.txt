@@ -1,0 +1,1 @@
+Open browser to http://localhost:8080 after build to access web
